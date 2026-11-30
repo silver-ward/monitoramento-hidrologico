@@ -484,7 +484,7 @@
 .measurements-card .chart-wrapper {
   position: relative;
   flex: 0 1 auto;
-  min-height: 200px;
+  min-height: 75px;
   min-width: 0;
   aspect-ratio: 1.6;
 }
