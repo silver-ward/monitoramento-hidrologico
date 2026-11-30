@@ -101,7 +101,7 @@ export default function MeasurementsTable({ readings }) {
 
   return (
     <Card
-      className="measurements-card"
+      className="measurements-table-card"
       title={
         <div>
           <span className="card-title"><TableOutlined />Consulta de Medições</span>
