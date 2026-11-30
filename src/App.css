@@ -487,6 +487,7 @@
   min-height: 75px;
   min-width: 0;
   aspect-ratio: 1.6;
+  overflow: hidden;
 }
 
 .measurements-card .ant-card-head-wrapper {
