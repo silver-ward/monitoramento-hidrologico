@@ -127,8 +127,8 @@ export default function MeasurementsTable({ readings }) {
         locale={{
           emptyText: 'Nenhuma medição encontrada para os filtros selecionados.',
           sortTitle: 'Clique para ordenar',
-          triggerAsc: 'Clique para ordenar crescente',
-          triggerDesc: 'Clique para ordenar decrescente',
+          triggerAsc: 'Clique para ordenar em ordem crescente',
+          triggerDesc: 'Clique para ordenar em ordem decrescente',
           cancelSort: 'Clique para remover ordenação',
         }}
         tableLayout="fixed"
